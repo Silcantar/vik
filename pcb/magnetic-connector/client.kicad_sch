@@ -2467,6 +2467,16 @@
 		)
 		(uuid "d1d6a0e1-0053-4612-aab6-a67ae9f33324")
 	)
+	(label "GND"
+		(at 69.85 15.24 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "db20aecc-5b05-4213-b061-d92204771ce2")
+	)
 	(label "3V3_OUT"
 		(at 71.12 78.74 90)
 		(effects
@@ -2506,6 +2516,16 @@
 			(justify right bottom)
 		)
 		(uuid "e3a766a8-b7ab-4b2a-bb5a-614ad700290c")
+	)
+	(label "GND"
+		(at 74.93 15.24 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "eb31556a-47ed-492d-a3dc-6aa351e2472a")
 	)
 	(label "MOSI"
 		(at 58.42 93.98 180)
@@ -3022,7 +3042,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "CLAMP0504DT"
+		(property "Value" "SRV05-4"
 			(at 116.1481 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3066,7 +3086,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2688137"
+		(property "LCSC" "C7420376"
 			(at 113.03 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -3206,7 +3226,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "CLAMP0504DT"
+		(property "Value" "SRV05-4"
 			(at 74.2381 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3250,7 +3270,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2688137"
+		(property "LCSC" "C7420376"
 			(at 71.12 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -3311,7 +3331,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "CLAMP0504DT"
+		(property "Value" "SRV05-4"
 			(at 154.2481 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3355,7 +3375,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2688137"
+		(property "LCSC" "C7420376"
 			(at 151.13 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -3505,10 +3525,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
+		(in_pos_files no)
+		(dnp yes)
 		(uuid "e89ca756-faf1-4cba-891f-f4d2babf8baf")
 		(property "Reference" "J_MC_CLI1"
 			(at 21.59 36.8299 0)

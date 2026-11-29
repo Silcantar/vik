@@ -2953,7 +2953,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "CLAMP0504DT"
+		(property "Value" "SRV05-4"
 			(at 131.3881 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2997,7 +2997,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2688137"
+		(property "LCSC" "C7420376"
 			(at 128.27 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -3042,10 +3042,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
+		(in_pos_files no)
+		(dnp yes)
 		(uuid "95923414-b325-46ee-b5a7-326e53aa1224")
 		(property "Reference" "J_MC_HOST1"
 			(at 83.8077 52.07 0)
@@ -3247,7 +3247,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "CLAMP0504DT"
+		(property "Value" "SRV05-4"
 			(at 169.4881 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3291,7 +3291,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2688137"
+		(property "LCSC" "C7420376"
 			(at 166.37 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -3474,7 +3474,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "CLAMP0504DT"
+		(property "Value" "SRV05-4"
 			(at 89.4781 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3518,7 +3518,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2688137"
+		(property "LCSC" "C7420376"
 			(at 86.36 81.28 0)
 			(hide yes)
 			(show_name no)
